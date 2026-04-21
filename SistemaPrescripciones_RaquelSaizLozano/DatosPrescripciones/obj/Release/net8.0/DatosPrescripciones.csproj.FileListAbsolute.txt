@@ -1,0 +1,15 @@
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\bin\Release\net8.0\DatosPrescripciones.deps.json
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\bin\Release\net8.0\DatosPrescripciones.dll
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\bin\Release\net8.0\DatosPrescripciones.pdb
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\bin\Release\net8.0\EntidadPrescripciones.dll
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\bin\Release\net8.0\EntidadPrescripciones.pdb
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\obj\Release\net8.0\DatosPrescripciones.csproj.AssemblyReference.cache
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\obj\Release\net8.0\DatosPrescripciones.GeneratedMSBuildEditorConfig.editorconfig
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\obj\Release\net8.0\DatosPrescripciones.AssemblyInfoInputs.cache
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\obj\Release\net8.0\DatosPrescripciones.AssemblyInfo.cs
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\obj\Release\net8.0\DatosPrescripciones.csproj.CoreCompileInputs.cache
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\obj\Release\net8.0\DatosPre.47286030.Up2Date
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\obj\Release\net8.0\DatosPrescripciones.dll
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\obj\Release\net8.0\refint\DatosPrescripciones.dll
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\obj\Release\net8.0\DatosPrescripciones.pdb
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\DatosPrescripciones\obj\Release\net8.0\ref\DatosPrescripciones.dll

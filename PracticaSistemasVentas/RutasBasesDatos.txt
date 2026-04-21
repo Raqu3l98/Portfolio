@@ -1,0 +1,2 @@
+// Ordenador clase Data Source=205P04\SQLSERVER;Initial Catalog=BDSISTEMAVENTAS_RaquelSaizLozano;Integrated Security=True;Trust Server Certificate=True
+//Ordenador casa Data Source=DESKTOP-IQTKBOG\SQLEXPRESS01;Initial Catalog=BDSISTEMAVENTAS_RaquelSaizLozano;Integrated Security=True;Trust Server Certificate=True

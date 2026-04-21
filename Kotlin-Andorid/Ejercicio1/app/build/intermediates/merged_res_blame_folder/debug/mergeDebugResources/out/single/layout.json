@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.rsl.ejercicio1.app-mergeDebugResources-35:/layout/lista_vehiculos.xml",
+        "source": "com.rsl.ejercicio1.app-main-38:/layout/lista_vehiculos.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.ejercicio1.app-mergeDebugResources-35:\\layout\\activity_alta.xml",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.ejercicio1.app-main-38:\\layout\\activity_alta.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.ejercicio1.app-mergeDebugResources-35:\\layout\\lista_vehiculos.xml",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.ejercicio1.app-main-38:\\layout\\lista_vehiculos.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.ejercicio1.app-mergeDebugResources-35:\\layout\\activity_consulta.xml",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.ejercicio1.app-main-38:\\layout\\activity_consulta.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.ejercicio1.app-mergeDebugResources-35:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.ejercicio1.app-main-38:\\layout\\activity_main.xml"
+    }
+]

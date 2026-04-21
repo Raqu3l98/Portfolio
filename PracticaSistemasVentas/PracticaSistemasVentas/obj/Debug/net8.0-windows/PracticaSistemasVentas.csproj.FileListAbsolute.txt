@@ -1,0 +1,17 @@
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\bin\Debug\net8.0-windows\PracticaSistemasVentas.exe
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\bin\Debug\net8.0-windows\PracticaSistemasVentas.deps.json
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\bin\Debug\net8.0-windows\PracticaSistemasVentas.runtimeconfig.json
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\bin\Debug\net8.0-windows\PracticaSistemasVentas.dll
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\bin\Debug\net8.0-windows\PracticaSistemasVentas.pdb
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\PracticaSistemasVentas.Form1.resources
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\PracticaSistemasVentas.csproj.GenerateResource.cache
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\PracticaSistemasVentas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\PracticaSistemasVentas.AssemblyInfoInputs.cache
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\PracticaSistemasVentas.AssemblyInfo.cs
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\PracticaSistemasVentas.csproj.CoreCompileInputs.cache
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\PracticaSistemasVentas.sourcelink.json
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\PracticaSistemasVentas.dll
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\refint\PracticaSistemasVentas.dll
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\PracticaSistemasVentas.pdb
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\PracticaSistemasVentas.genruntimeconfig.cache
+C:\Users\dam\Documents\DAM2\DDI\PracticaSistemasVentas\PracticaSistemasVentas\obj\Debug\net8.0-windows\ref\PracticaSistemasVentas.dll

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Login</string>
+    <string name="iniciar">Iniciar Sesión</string>
+    <string name="requerido">Requerido</string>
+    <string name="contra">Contraseña</string>
+    <string name="usuario">Usuario</string>
+    <string name="telefono">telefono</string>
+    <string name="nombre">nombre</string>
+    <string name="dni">dni</string>
+    <string name="regresar">regresar</string>
+    <string name="cancelar">cancelar</string>
+    <string name="guardar">guardar</string>
+    <string name="email">email</string>
+    <string name="fecha">fecha</string>
+    <string name="observaciones">observaciones</string>
+    <string name="denominacion">denominacion</string>
+    <string name="codigo">codigo</string>
+</resources>

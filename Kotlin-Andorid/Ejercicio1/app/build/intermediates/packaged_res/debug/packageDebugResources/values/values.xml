@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Ejercicio1</string>
+    <string name="contra">Contraseña</string>
+    <string name="iniciar">Iniciar Sesión</string>
+    <string name="requerido">Requerido</string>
+    <string name="usuario">Usuario</string>
+    <style name="Base.Theme.Ejercicio1" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.Ejercicio1" parent="Base.Theme.Ejercicio1"/>
+</resources>

@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-mergeDebugResources-42:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.rsl.booktracer.app-mergeDebugResources-42:/layout/activity_alta.xml",
+        "source": "com.rsl.booktracer.app-main-45:/layout/activity_alta.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-mergeDebugResources-42:\\layout\\activity_alta.xml",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\layout\\activity_alta.xml"
+    },
+    {
+        "merged": "com.rsl.booktracer.app-mergeDebugResources-42:/layout/activity_main.xml",
+        "source": "com.rsl.booktracer.app-main-45:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.rsl.booktracer.app-mergeDebugResources-42:/layout/activity_alta_persona.xml",
+        "source": "com.rsl.booktracer.app-main-45:/layout/activity_alta_persona.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-mergeDebugResources-42:\\layout\\activity_alta_persona.xml",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\layout\\activity_alta_persona.xml"
+    },
+    {
+        "merged": "com.rsl.booktracer.app-mergeDebugResources-42:/layout/lista_libros.xml",
+        "source": "com.rsl.booktracer.app-main-45:/layout/lista_libros.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-mergeDebugResources-42:\\layout\\lista_libros.xml",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\layout\\lista_libros.xml"
+    }
+]

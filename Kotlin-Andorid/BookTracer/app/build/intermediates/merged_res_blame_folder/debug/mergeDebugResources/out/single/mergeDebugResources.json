@@ -1,0 +1,138 @@
+[
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\layout_activity_alta_persona.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\layout\\activity_alta_persona.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\layout_activity_alta.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\layout\\activity_alta.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.rsl.booktracer.app-debug-43:/layout_activity_alta.xml.flat",
+        "source": "com.rsl.booktracer.app-main-45:/layout/activity_alta.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\drawable_img_atras.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\drawable\\img_atras.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.rsl.booktracer.app-debug-43:/layout_activity_alta_persona.xml.flat",
+        "source": "com.rsl.booktracer.app-main-45:/layout/activity_alta_persona.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\drawable_img_annadir.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\drawable\\img_annadir.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.rsl.booktracer.app-debug-43:/layout_lista_libros.xml.flat",
+        "source": "com.rsl.booktracer.app-main-45:/layout/lista_libros.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\layout_lista_libros.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\layout\\lista_libros.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\drawable_img_lb_cerr.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\drawable\\img_lb_cerr.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\drawable_img_borrar_campo.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\drawable\\img_borrar_campo.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\drawable_img_persona.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\drawable\\img_persona.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\drawable_img_guardar.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\drawable\\img_guardar.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "com.rsl.booktracer.app-debug-43:/layout_activity_main.xml.flat",
+        "source": "com.rsl.booktracer.app-main-45:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\drawable_img_lb_abr.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\drawable\\img_lb_abr.xml"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-debug-43:\\drawable_img_biblio.xml.flat",
+        "source": "C:\\Users\\dam\\.gradle\\daemon\\8.13\\com.rsl.booktracer.app-main-45:\\drawable\\img_biblio.xml"
+    },
+    {
+        "merged": "com.rsl.booktracer.app-debug-43:/menu_toolbar_menu.xml.flat",
+        "source": "com.rsl.booktracer.app-main-45:/menu/toolbar_menu.xml"
+    },
+    {
+        "merged": "com.rsl.booktracer.app-debug-43:/drawable_img_cerrar.xml.flat",
+        "source": "com.rsl.booktracer.app-main-45:/drawable/img_cerrar.xml"
+    }
+]

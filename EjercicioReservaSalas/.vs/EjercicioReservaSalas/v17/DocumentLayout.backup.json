@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dam\\Documents\\DAM2\\DDI\\EjercicioReservaSalas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF01F7AF-AC5B-49C8-8D59-B99D0D7B8111}|EjercicioReservaSalas\\EjercicioReservaSalas.csproj|c:\\users\\dam\\documents\\dam2\\ddi\\ejercicioreservasalas\\ejercicioreservasalas\\formularioprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF01F7AF-AC5B-49C8-8D59-B99D0D7B8111}|EjercicioReservaSalas\\EjercicioReservaSalas.csproj|solutionrelative:ejercicioreservasalas\\formularioprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF01F7AF-AC5B-49C8-8D59-B99D0D7B8111}|EjercicioReservaSalas\\EjercicioReservaSalas.csproj|c:\\users\\dam\\documents\\dam2\\ddi\\ejercicioreservasalas\\ejercicioreservasalas\\formularioprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CF01F7AF-AC5B-49C8-8D59-B99D0D7B8111}|EjercicioReservaSalas\\EjercicioReservaSalas.csproj|solutionrelative:ejercicioreservasalas\\formularioprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF01F7AF-AC5B-49C8-8D59-B99D0D7B8111}|EjercicioReservaSalas\\EjercicioReservaSalas.csproj|c:\\users\\dam\\documents\\dam2\\ddi\\ejercicioreservasalas\\ejercicioreservasalas\\ejercicioreservasalas.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{CF01F7AF-AC5B-49C8-8D59-B99D0D7B8111}|EjercicioReservaSalas\\EjercicioReservaSalas.csproj|solutionrelative:ejercicioreservasalas\\ejercicioreservasalas.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF01F7AF-AC5B-49C8-8D59-B99D0D7B8111}|EjercicioReservaSalas\\EjercicioReservaSalas.csproj|c:\\users\\dam\\documents\\dam2\\ddi\\ejercicioreservasalas\\ejercicioreservasalas\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{CF01F7AF-AC5B-49C8-8D59-B99D0D7B8111}|EjercicioReservaSalas\\EjercicioReservaSalas.csproj|solutionrelative:ejercicioreservasalas\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\dam\\Documents\\DAM2\\DDI\\EjercicioReservaSalas\\EjercicioReservaSalas\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "EjercicioReservaSalas\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\dam\\Documents\\DAM2\\DDI\\EjercicioReservaSalas\\EjercicioReservaSalas\\Properties\\Resources.resx",
+              "RelativeToolTip": "EjercicioReservaSalas\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-10T09:49:34.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EjercicioReservaSalas",
+              "DocumentMoniker": "C:\\Users\\dam\\Documents\\DAM2\\DDI\\EjercicioReservaSalas\\EjercicioReservaSalas\\EjercicioReservaSalas.csproj",
+              "RelativeDocumentMoniker": "EjercicioReservaSalas\\EjercicioReservaSalas.csproj",
+              "ToolTip": "C:\\Users\\dam\\Documents\\DAM2\\DDI\\EjercicioReservaSalas\\EjercicioReservaSalas\\EjercicioReservaSalas.csproj",
+              "RelativeToolTip": "EjercicioReservaSalas\\EjercicioReservaSalas.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-10T09:49:30.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormularioPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\dam\\Documents\\DAM2\\DDI\\EjercicioReservaSalas\\EjercicioReservaSalas\\FormularioPrincipal.cs",
+              "RelativeDocumentMoniker": "EjercicioReservaSalas\\FormularioPrincipal.cs",
+              "ToolTip": "C:\\Users\\dam\\Documents\\DAM2\\DDI\\EjercicioReservaSalas\\EjercicioReservaSalas\\FormularioPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EjercicioReservaSalas\\FormularioPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T21:30:32.348Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormularioPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\dam\\Documents\\DAM2\\DDI\\EjercicioReservaSalas\\EjercicioReservaSalas\\FormularioPrincipal.cs",
+              "RelativeDocumentMoniker": "EjercicioReservaSalas\\FormularioPrincipal.cs",
+              "ToolTip": "C:\\Users\\dam\\Documents\\DAM2\\DDI\\EjercicioReservaSalas\\EjercicioReservaSalas\\FormularioPrincipal.cs",
+              "RelativeToolTip": "EjercicioReservaSalas\\FormularioPrincipal.cs",
+              "ViewState": "AgIAAGUBAAAAAAAAAAAcwJEBAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T21:02:03.615Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

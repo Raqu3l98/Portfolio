@@ -1,0 +1,17 @@
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\bin\Release\net8.0\NegocioPrescripciones.deps.json
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\bin\Release\net8.0\NegocioPrescripciones.dll
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\bin\Release\net8.0\NegocioPrescripciones.pdb
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\bin\Release\net8.0\DatosPrescripciones.dll
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\bin\Release\net8.0\EntidadPrescripciones.dll
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\bin\Release\net8.0\DatosPrescripciones.pdb
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\bin\Release\net8.0\EntidadPrescripciones.pdb
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\obj\Release\net8.0\NegocioPrescripciones.csproj.AssemblyReference.cache
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\obj\Release\net8.0\NegocioPrescripciones.GeneratedMSBuildEditorConfig.editorconfig
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\obj\Release\net8.0\NegocioPrescripciones.AssemblyInfoInputs.cache
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\obj\Release\net8.0\NegocioPrescripciones.AssemblyInfo.cs
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\obj\Release\net8.0\NegocioPrescripciones.csproj.CoreCompileInputs.cache
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\obj\Release\net8.0\NegocioP.2C65F06F.Up2Date
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\obj\Release\net8.0\NegocioPrescripciones.dll
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\obj\Release\net8.0\refint\NegocioPrescripciones.dll
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\obj\Release\net8.0\NegocioPrescripciones.pdb
+H:\DDI\SistemaPrescripciones_RaquelSaizLozano\NegocioPrescripciones\obj\Release\net8.0\ref\NegocioPrescripciones.dll
